@@ -1,7 +1,7 @@
 
 
 ![Visitor Counter](https://anime-counter.lulushu.workers.dev/@ReubenPercival?theme=l)
-[![](https://ghstats.dev/api/card?username=YOUR_USERNAME&theme=tokyonight)](https://github.com/rowkavdev/GitHub-profile-stats)
+[![](https://ghstats.dev/api/card?username=ReubenPercival&theme=tokyonight)](https://github.com/rowkavdev/GitHub-profile-stats)
 
 # About Me
 
